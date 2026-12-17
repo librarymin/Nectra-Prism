@@ -1,0 +1,14 @@
+NECTRA PRISM 1.0.0 RC1  |  Windows x64
+정식 출시 후보 / 2026-12-17
+
+마이크가 없어도 사용 가능
+1. ZIP을 모두 풉니다. Samples/Prism-RC1-ABCD-KO.wav를 낮은 볼륨으로 재생하세요.
+   0초 원본 → 13초 0.21 자동(미학습) → 26초 RC1 자동 → 39초 RC1 수동 학습.
+   같은 고정 합성 음원, 동일 볼륨, Monitor/Discord 설정입니다. 실제 마이크 음원은 아닙니다.
+2. PrismCheck.exe: 인접한 새 VST3 파일을 로드하여 검사(오디오 장치 불필요).
+3. PrismTest.exe: 0.21과 RC1을 비교, 14단계 결과 ZIP을 로컬에 만듭니다. 실제 DAW drop-out을 측정하지 않습니다. 원하면 결과 ZIP을 보내 주세요. Diagnostics 폴더는 비교 전용입니다.
+4. PrismEditor.exe: 독립 Windows 편집기입니다. 예제를 열고 미리 듣기, 복원 적용, A/B/D 비교.
+5. Nectra-Prism-Editor-1.0.0-RC1-KO.html: Chrome/Edge에서 열 수 있는 오프라인 편집기입니다.
+
+설치/삭제와 Discord 설정은 한글가이드.txt를 확인하세요.
+이번 Windows 파일들은 새로 빌드했고 PE 형식을 검증했으나 이 환경에서는 실제 Windows 실행이 불가능합니다. 0.21의 실제 DAW 확인과 RC1의 검증을 구분합니다. 서명되지 않은 후보 빌드입니다. 의심되는 보안 경고를 우회하지 마세요.

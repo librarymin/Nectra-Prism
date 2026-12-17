@@ -1,0 +1,24 @@
+Reduction 44100 0 1.40431
+44100 mode 0 latency 127 automatic attenuation 1.40431 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 44100 1 1.30483
+44100 mode 1 latency 702 automatic attenuation 1.30483 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 44100 2 1.26305
+44100 mode 2 latency 1278 automatic attenuation 1.26305 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 44100 3 1.31557
+44100 mode 3 latency 4350 automatic attenuation 1.31557 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 48000 0 1.40132
+48000 mode 0 latency 127 automatic attenuation 1.40132 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 48000 1 1.30563
+48000 mode 1 latency 702 automatic attenuation 1.30563 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 48000 2 1.26055
+48000 mode 2 latency 1278 automatic attenuation 1.26055 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 48000 3 1.3115
+48000 mode 3 latency 4350 automatic attenuation 1.3115 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 96000 0 1.40641
+96000 mode 0 latency 127 automatic attenuation 1.40641 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 96000 1 1.31376
+96000 mode 1 latency 702 automatic attenuation 1.31376 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 96000 2 1.27129
+96000 mode 2 latency 1278 automatic attenuation 1.27129 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS
+Reduction 96000 3 1.30379
+96000 mode 3 latency 4350 automatic attenuation 1.30379 dB; block invariance, no project profile persistence, adaptive off, silence, tone and manual learn PASS

@@ -1,0 +1,6 @@
+48k mono Discord Monitor, 60s fixed synthetic DAW source. No audio device.
+0.21 unlearned background reduction 1-4s 0.008063319600331909 speech+desk error reduction (mean of three segments) 7.458790777650037 clean voice RMS change -0.03973158860305048
+RC1 unlearned background reduction 1-4s 4.103521095970059 speech+desk error reduction (mean of three segments) 7.618858178431815 clean voice RMS change -0.05070208048819561
+0.21 manual learn background reduction 1-4s 3.6786368149366666 speech+desk error reduction (mean of three segments) 7.699938326404596 clean voice RMS change -0.06924110920748916
+RC1 manual learn background reduction 1-4s 3.6786368149366666 speech+desk error reduction (mean of three segments) 7.699938326404596 clean voice RMS change -0.06924110920748916
+PASS: manual path identical, useful automatic attenuation, clean voice RMS retained. WAV sections 0/13/26/39s.

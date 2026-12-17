@@ -1,0 +1,3 @@
+PASS 30 minutes of audio processed offline, one continuous 48 kHz mono stream, 64 frames.
+1350000 blocks, 225 repetitions of first 8 seconds of Prism-DAW-60s.wav, 15 five-second scans, alternating monitor tap.
+Every sample finite. Peak 0.275919, per-loop energy range 64.0787 to 64.0812. Automatic profile active, delay 127. No device attached.

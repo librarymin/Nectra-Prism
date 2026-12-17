@@ -1,0 +1,38 @@
+Nectra Prism 1.0.0-RC1   |   PC Test Kit RC1
+마이크와 오디오 장치를 사용하지 않습니다. 결과는 이 폴더에만 저장합니다.
+창을 닫지 마세요. 12번은 약 24초, 13·14번은 각각 10초 이상 걸립니다.
+
+[1/14] basic ... OK  (677 ms)
+[2/14] a1_0210 ... OK  (600 ms)
+[3/14] b1_rc1 ... OK  (680 ms)
+[4/14] b2_rc1 ... OK  (621 ms)
+[5/14] a2_0210 ... OK  (568 ms)
+[6/14] a3_0210 ... OK  (605 ms)
+[7/14] b3_rc1 ... OK  (670 ms)
+[8/14] b4_rc1 ... OK  (580 ms)
+[9/14] a4_0210 ... OK  (555 ms)
+[10/14] matrix_rc1 ... OK  (2398 ms)
+[11/14] matrix_0210 ... OK  (2352 ms)
+[12/14] paced_rc1 ... OK  (24062 ms)
+[13/14] ui_0210 ... OK  (0 ms)
+[14/14] ui_rc1 ... OK  (1 ms)
+
+Prism Test Kit RC1   |   0.21.0 + 1.0.0-RC1
+failed_or_interrupted_jobs=0
+Audio device access = none. No ASIO or host dropouts are measured.
+Times are microseconds. Full timing rows and event logs are separate.
+Output hashes may differ when automatic background estimation engages. UI runs 0.21.0 first.
+0.21.0 48k/64 mono, calls=96000 p50=13.0900 p99=33.2900 max=19119.2320 over=5
+1.0.0-RC1 48k/64 mono, calls=96000 p50=13.6860 p99=40.5260 max=21322.0820 over=7
+main_comparison_hash_match=no
+0.21.0 96k/64 stereo, calls=48000 p50=11.9880 p99=40.7365 max=5355.9640 over=3
+1.0.0-RC1 96k/64 stereo, calls=48000 p50=12.6440 p99=33.7405 max=790.0180 over=2
+stereo96_comparison_hash_match=no
+Main values summarize the median of the per-pass percentiles. Worst max and total over-budget count shown.
+Quality 0/1/2/3 = Monitor/Balanced/HQ/Ultra. Main and matrix have no learned room profile.
+Paced run uses a software timer. wake_late_us includes scheduling and host work. This is not audio device latency.
+
+검사 종료  /  확인이 필요한 단계 0개
+오류가 있어도 아래 결과 ZIP을 채팅에 첨부해 주세요.
+
+Prism-Report-20261217-162033-0.zip

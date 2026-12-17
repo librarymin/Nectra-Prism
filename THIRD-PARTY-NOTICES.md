@@ -1,0 +1,7 @@
+# Third-party notices and release review
+
+- Original Nectra Prism software and associated documentation are offered under the MIT License (see root `LICENSE`). Third-party code, compiler runtimes, and third-party material remain governed by their respective licenses. This license does not grant rights to third-party assets or trademarks.
+- VST3 pluginterfaces: Steinberg Media Technologies GmbH, MIT; see Steinberg-MIT.txt and Source/vendor/pluginterfaces/LICENSE.txt.
+- Windows/WASM artifacts built using Zig 0.14.1. Existing notices for Zig, libc++, libc++abi, libunwind and WASI libc are retained in Licenses/. Build tool itself is not distributed. Compiler-runtime and platform-specific redistribution requirements have not received a comprehensive legal audit.
+- Learned DSP coefficients are provided as source headers. Training scripts use generated synthetic speech (including eSpeak NG/Flite) and simulated desk/room noise rather than downloaded recordings; see Source/SpeechKO.py, VoiceTest.py, DeskScenes21.py and TrainOverlap.py. Review the applicable voice/model and fixture provenance before distributing bundled audio or generated coefficients. This notice does not establish a third-party grant or guarantee dataset rights.
+- No external hosted noise-reduction model, RNNoise binary or paid restoration SDK is required by the included build. No claim of compatibility or performance parity with iZotope RX is made.

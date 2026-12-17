@@ -1,0 +1,8 @@
+Round trip identical bytes: Korean and non-BMP text, original, current, profile, report, selection, zoom, cursor, pending strokes, undo/redo and render
+Truncation, corruption, trailing bytes, invalid version, oversized text, non-finite value and interrupted publish rejected
+Two recovery slots: newest valid and corrupt-newest fallback pass
+Linux forced exit before replacement preserves destination; exit after checkpoint restores revision 3
+Background snapshot independent of undo pass
+Autosave: idle delay, drag deferral, rate limit, two slots, change during write, failure and retry pass
+Stereo, serial preset and 40 saved revisions after eviction pass
+PASS

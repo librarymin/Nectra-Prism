@@ -1,0 +1,7 @@
+Smart, example global error reduction 23.0666 dB
+Brush, global error reduction 20.3472 dB
+Overlapping, reverse, vertical and point strokes pass
+Phase, 997 Hz calibration / 40 ms dropout, error reduction 11.4534 dB
+Stereo isolation, boundaries, missing context and cancellation pass
+40-level undo/redo exact, 8 evictions, saved revision, jump, branch, reopen pass
+PASS

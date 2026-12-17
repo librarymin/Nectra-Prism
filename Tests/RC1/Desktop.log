@@ -1,0 +1,7 @@
+Discord desk, error reduction vs clean at 2.3 s to end = 7.26716 dB. Samples 405891
+Max deviation vs 0.21 HTML 16-bit comparison = 1.52737e-05
+Preset binary parity, auto noise, audio monitor A/B/delta, undo and redo pass
+Band attenuation 3020-3570 Hz. Error reduction 20.3908 dB, outside selection exact
+Archive 60 Hz, clicks, flat peaks and serial render pass
+5 rates, mono/stereo WAV24/float32, odd sizes, truncated files, invalid float, 4 mode timing, cancellation pass
+PASS

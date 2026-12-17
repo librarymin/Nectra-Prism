@@ -1,0 +1,6 @@
+old 48k/64, mono, Discord, 127 samples, after one warm-up, 24000 calls. us per block: median 12.028, p99 103.265, max 5545.33, over 1333.33us 4
+new 48k/64, mono, Discord, 127 samples, after one warm-up, 24000 calls. us per block: median 12.078, p99 27.341, max 270.808, over 1333.33us 0
+new 48k/64, mono, Discord, 127 samples, after one warm-up, 24000 calls. us per block: median 12.138, p99 44.707, max 1952.97, over 1333.33us 1
+old 48k/64, mono, Discord, 127 samples, after one warm-up, 24000 calls. us per block: median 11.968, p99 44.937, max 1118.35, over 1333.33us 0
+old 48k/64, mono, Discord, 127 samples, after one warm-up, 24000 calls. us per block: median 11.737, p99 37.297, max 2812.94, over 1333.33us 2
+new 48k/64, mono, Discord, 127 samples, after one warm-up, 24000 calls. us per block: median 12.158, p99 100.261, max 5811.96, over 1333.33us 5

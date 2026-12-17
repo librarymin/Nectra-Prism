@@ -1,0 +1,6 @@
+Incremental vs conventional noise calibration, all bins in four modes, silence rejection, restart PASS
+32-bit, 2400 stereo blocks, 1..512 frames, aliasing, reference, nonfinite input, restart, mixed routes, guard samples, malformed blocks and forced gate contention PASS
+64-bit, 2400 stereo blocks, 1..512 frames, aliasing, reference, nonfinite input, restart, mixed routes, guard samples, malformed blocks and forced gate contention PASS
+400 concurrent state round trips during 1800 callbacks, consistent control pairs PASS
+Desk AVX path enabled
+PASS

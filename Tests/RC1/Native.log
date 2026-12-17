@@ -1,0 +1,39 @@
+44100 Hz Monitor measured unity delay 127 max error 5.58794e-09 bypass, delta and variable buffers pass
+44100 Hz Balanced measured unity delay 702 max error 7.45058e-09 bypass, delta and variable buffers pass
+44100 Hz HQ measured unity delay 1278 max error 5.58794e-09 bypass, delta and variable buffers pass
+44100 Hz Ultra measured unity delay 4350 max error 7.45058e-09 bypass, delta and variable buffers pass
+48000 Hz Monitor measured unity delay 127 max error 5.58794e-09 bypass, delta and variable buffers pass
+48000 Hz Balanced measured unity delay 702 max error 7.45058e-09 bypass, delta and variable buffers pass
+48000 Hz HQ measured unity delay 1278 max error 5.58794e-09 bypass, delta and variable buffers pass
+48000 Hz Ultra measured unity delay 4350 max error 7.45058e-09 bypass, delta and variable buffers pass
+96000 Hz Monitor measured unity delay 127 max error 5.58794e-09 bypass, delta and variable buffers pass
+96000 Hz Balanced measured unity delay 702 max error 7.45058e-09 bypass, delta and variable buffers pass
+96000 Hz HQ measured unity delay 1278 max error 5.58794e-09 bypass, delta and variable buffers pass
+96000 Hz Ultra measured unity delay 4350 max error 7.45058e-09 bypass, delta and variable buffers pass
+Legacy state flag and Neural voice restore pass
+4 noise profiles, controls, quality, sample rate and corrupt state pass. Host delay notifications: 15
+Sidechain 397-sample cancellation and true dry bypass pass
+Read preset 1 keyboard 0 quality 2
+Read preset 2 keyboard 0.76 quality 0
+Read preset 3 keyboard 0 quality 2
+Read preset 4 keyboard 0.8 quality 0
+Read preset 5 keyboard 0.8 quality 0
+Read preset 6 keyboard 0.8 quality 0
+Read preset 7 keyboard 0.8 quality 0
+Read preset 8 keyboard 0 quality 2
+Read preset 9 keyboard 0 quality 0
+Legacy and Prism preset mapping pass
+44100 Monitor serial latency 524 impulse, bypass, difference, 64/509 blocks pass
+44100 Balanced serial latency 2297 impulse, bypass, difference, 64/509 blocks pass
+44100 HQ serial latency 4089 impulse, bypass, difference, 64/509 blocks pass
+44100 Ultra serial latency 13305 impulse, bypass, difference, 64/509 blocks pass
+48000 Monitor serial latency 524 impulse, bypass, difference, 64/509 blocks pass
+48000 Balanced serial latency 2297 impulse, bypass, difference, 64/509 blocks pass
+48000 HQ serial latency 4089 impulse, bypass, difference, 64/509 blocks pass
+48000 Ultra serial latency 13305 impulse, bypass, difference, 64/509 blocks pass
+96000 Monitor serial latency 524 impulse, bypass, difference, 64/509 blocks pass
+96000 Balanced serial latency 2297 impulse, bypass, difference, 64/509 blocks pass
+96000 HQ serial latency 4089 impulse, bypass, difference, 64/509 blocks pass
+96000 Ultra serial latency 13305 impulse, bypass, difference, 64/509 blocks pass
+Desk to Voice vs Voice to Desk max difference 0.0615234
+Reorder, bypass slot, remove, empty, bad routes, serial learn and project recall pass
